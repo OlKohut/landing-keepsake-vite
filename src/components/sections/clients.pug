@@ -1,14 +1,13 @@
-section.section#clients
+section.section.clients#clients
     .container
         h2.section-title Clients &amp; kind words
-        ul.clients
+        ul.clients__list
             each client in clients
-                li= client
+                li.clients__item= client
         figure.review
             blockquote.review__text= review.text
             figcaption.review__author
                 span.avatar(aria-hidden='true')= review.initials
-                span
+                span.review__person
                     b.review__name= review.name
-                    br
                     span.review__job= review.job

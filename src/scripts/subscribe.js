@@ -1,12 +1,17 @@
 const form = document.getElementById('subscribe');
 
 if (form) {
+  const success = form.querySelector('.subscribe__success');
+
   form.addEventListener('submit', (event) => {
     event.preventDefault();
-    form.classList.add('was-submitted');
 
-    if (form.checkValidity()) {
-      form.hidden = true;
+    const isValid = form.checkValidity();
+    form.classList.toggle('subscribe--invalid', !isValid);
+
+    if (isValid && success) {
+      success.hidden = false;
+      form.reset();
     }
   });
 }
