@@ -20,4 +20,9 @@ export default {
             '@assets': path.resolve(import.meta.dirname, 'src/assets')
         },
     },
+    build: {
+        // не вбудовувати малі зображення в HTML як base64:
+        // для <picture> потрібні окремі файли AVIF/WebP/JPEG у dist
+        assetsInlineLimit: 0,
+    },
 }
