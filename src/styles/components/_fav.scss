@@ -5,6 +5,7 @@
 
   @include mq(md) {
     @include flex-center;
+
     width: rem(36);
     height: rem(36);
     color: var(--color-white);

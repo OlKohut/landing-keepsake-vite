@@ -6,6 +6,7 @@
 
   &__link {
     @include flex-center;
+
     width: rem(28);
     height: rem(28);
     font: 700 rem(11) / 1 var(--font-body);

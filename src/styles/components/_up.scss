@@ -2,6 +2,7 @@
 
 .up {
   @include flex-center;
+
   position: fixed;
   right: rem(16);
   bottom: rem(16);

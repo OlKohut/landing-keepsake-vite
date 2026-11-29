@@ -19,6 +19,7 @@
 
   &__icon {
     @include flex-center;
+
     width: var(--icon-service);
     height: var(--icon-service);
     margin: 0 auto rem(16);

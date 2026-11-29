@@ -25,7 +25,9 @@
   &__overlay {
     position: absolute;
     inset: 0;
+
     @include flex-center(column);
+
     gap: rem(8);
     color: var(--color-white);
     text-align: center;
@@ -42,6 +44,7 @@
 
   &__plus {
     @include flex-center;
+
     width: rem(44);
     height: rem(44);
     margin-bottom: rem(6);
