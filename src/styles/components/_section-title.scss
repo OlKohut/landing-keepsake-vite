@@ -5,7 +5,7 @@
   align-items: center;
   gap: rem(10);
   margin-bottom: rem(28);
-  font: 400 rem(18) / 1.2 var(--font-head);
+  font: 400 #{rem(18)} / 1.2 var(--font-head);
   text-transform: uppercase;
   letter-spacing: 1.5px;
   color: var(--color-text-dark);

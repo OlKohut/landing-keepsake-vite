@@ -9,7 +9,7 @@
 
     width: rem(28);
     height: rem(28);
-    font: 700 rem(11) / 1 var(--font-body);
+    font: 700 #{rem(11)} / 1 var(--font-body);
     color: var(--color-white);
     background: var(--color-accent);
     border-radius: 50%;

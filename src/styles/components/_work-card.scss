@@ -48,13 +48,13 @@
     width: rem(44);
     height: rem(44);
     margin-bottom: rem(6);
-    font: 300 rem(28) / 1 var(--font-head);
+    font: 300 #{rem(28)} / 1 var(--font-head);
     background: var(--color-teal);
     border-radius: 50%;
   }
 
   &__name {
-    font: 400 rem(16) / 1 var(--font-head);
+    font: 400 #{rem(16)} / 1 var(--font-head);
     text-transform: uppercase;
     letter-spacing: 1.5px;
   }
